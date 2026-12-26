@@ -1,9 +1,6 @@
-# edge_config.yaml
 intersection_id: "KTM_KALIMATI_01"
-latitude: 27.7172
-longitude: 85.3240
-video_source: "4K Road Traffic Video 10 Minutes of Heavy Traffic Noise in New B.mp4"
-# For real deployment, this would be:
-# video_source: "rtsp://admin:password@192.168.1.100:554/stream"
+latitude: 27.698401
+longitude: 85.299397
+video_source: "Road traffic video for object recognition.mp4"
 send_interval_frames: 30
 scale_factor: 0.5
