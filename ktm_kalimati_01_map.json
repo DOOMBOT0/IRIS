@@ -1,0 +1,67 @@
+{
+  "intersection_id": "KTM_KALIMATI_01",
+  "latitude": 27.698401,
+  "longitude": 85.299397,
+  "approaches": [
+    {
+      "approach_id": "approach_1",
+      "lanes": [
+        {
+          "lane_id": "lane_1",
+          "polygon_coords": [
+            [
+              684,
+              364
+            ],
+            [
+              840,
+              354
+            ],
+            [
+              1248,
+              610
+            ],
+            [
+              774,
+              680
+            ],
+            [
+              688,
+              360
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "approach_id": "approach_2",
+      "lanes": [
+        {
+          "lane_id": "lane_2",
+          "polygon_coords": [
+            [
+              434,
+              352
+            ],
+            [
+              592,
+              368
+            ],
+            [
+              502,
+              694
+            ],
+            [
+              22,
+              600
+            ],
+            [
+              434,
+              352
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
